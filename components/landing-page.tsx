@@ -173,7 +173,7 @@ export function LandingPage() {
             <a href="https://github.com/alanmaizon">
               <Github size={18} aria-hidden="true" /> GitHub
             </a>
-            <a href="https://www.linkedin.com/in/alanmaizon/">
+            <a href="https://www.linkedin.com/in/maizonalan/">
               <Linkedin size={18} aria-hidden="true" /> LinkedIn
             </a>
           </div>
