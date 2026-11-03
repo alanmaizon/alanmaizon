@@ -6,9 +6,9 @@ import type { Language } from "@/lib/types"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Play & Sing with Alan — Learn Guitar & Singing in 6 Weeks",
+  title: "Alan Maizon — Software developer",
   description:
-    "The ultimate 1-on-1 method for absolute beginners to learn to play guitar and sing at the same time. Take the 10-minute AI voice intake to find your stage and get a personalized 6-week plan.",
+    "Alan Maizon is a software developer building thoughtful digital experiences across 3D, creative tools, and AI.",
 }
 
 export const viewport: Viewport = {
