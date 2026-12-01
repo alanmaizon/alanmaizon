@@ -1,3 +1,18 @@
-# Alan Maizon
+# Selected Projects
 
-Currently unemployed and looking for my next opportunity.
+A collection of software, data, and interactive projects.
+
+## Software and data
+
+- [CampusPulse](https://github.com/alanmaizon/CampusPulse) — An ASP.NET Core education-management API.
+- [FlowLens](https://github.com/alanmaizon/FlowLens) — A business-process analysis copilot that turns process documentation into reports and implementation opportunities.
+- [PyBot](https://github.com/alanmaizon/pybot) — A rule-based chatbot written in pure Python.
+
+## Interactive projects
+
+- [Open-This-Wall](https://github.com/alanmaizon/Open-This-Wall) — An interactive guide to analytic geometry, with draggable 2D figures and orbitable 3D scenes.
+- [Rubikon](https://github.com/alanmaizon/rubik-on-bass) — An interactive 4×4 Rubik's Cube audiovisual sequencer built with Three.js and Tone.js.
+
+## More
+
+Browse the [full project list](https://github.com/alanmaizon?tab=repositories) on GitHub.

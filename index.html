@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alan Maizon's profile and portfolio.">
-  <title>Alan Maizon | Portfolio</title>
+  <meta name="description" content="A selection of software, data, and interactive projects.">
+  <title>Selected Projects | Portfolio</title>
   <style>
     :root {
       color-scheme: light;
@@ -24,7 +24,7 @@
     }
 
     main {
-      width: min(100%, 680px);
+      width: min(100%, 880px);
       padding: clamp(30px, 7vw, 64px);
       border: 1px solid #e1e8f2;
       border-radius: 22px;
@@ -56,6 +56,49 @@
       line-height: 1.65;
     }
 
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .project {
+      padding: 20px;
+      border: 1px solid #e1e8f2;
+      border-radius: 14px;
+      background: #fbfcfe;
+    }
+
+    .project h2 {
+      margin: 0;
+      font-size: 19px;
+      letter-spacing: -.02em;
+    }
+
+    .project p {
+      margin: 9px 0 14px;
+      font-size: 15px;
+    }
+
+    .project a {
+      display: inline;
+      min-height: 0;
+      padding: 0;
+      background: transparent;
+      color: #2857c5;
+      font-size: 14px;
+    }
+
+    .project a:hover, .project a:focus-visible {
+      background: transparent;
+      color: #173c98;
+      text-decoration: underline;
+    }
+
+    .more { margin: 26px 0 0; }
+    .more a { font-size: 15px; }
+
     a {
       display: inline-flex;
       align-items: center;
@@ -75,9 +118,36 @@
 <body>
   <main>
     <p class="eyebrow">Portfolio</p>
-    <h1>Alan Maizon</h1>
-    <p>Currently looking for my next opportunity.</p>
-    <a href="https://github.com/alanmaizon">Explore my GitHub</a>
+    <h1>Selected Projects</h1>
+    <p>A collection of software, data, and interactive projects.</p>
+    <section class="projects" aria-label="Featured projects">
+      <article class="project">
+        <h2>CampusPulse</h2>
+        <p>An ASP.NET Core education-management API.</p>
+        <a href="https://github.com/alanmaizon/CampusPulse">View project</a>
+      </article>
+      <article class="project">
+        <h2>FlowLens</h2>
+        <p>A business-process analysis copilot that turns process documentation into reports and implementation opportunities.</p>
+        <a href="https://github.com/alanmaizon/FlowLens">View project</a>
+      </article>
+      <article class="project">
+        <h2>PyBot</h2>
+        <p>A rule-based chatbot written in pure Python.</p>
+        <a href="https://github.com/alanmaizon/pybot">View project</a>
+      </article>
+      <article class="project">
+        <h2>Open-This-Wall</h2>
+        <p>An interactive guide to analytic geometry, with draggable 2D figures and orbitable 3D scenes.</p>
+        <a href="https://github.com/alanmaizon/Open-This-Wall">View project</a>
+      </article>
+      <article class="project">
+        <h2>Rubikon</h2>
+        <p>An interactive 4×4 Rubik's Cube audiovisual sequencer built with Three.js and Tone.js.</p>
+        <a href="https://github.com/alanmaizon/rubik-on-bass">View project</a>
+      </article>
+    </section>
+    <p class="more"><a href="https://github.com/alanmaizon?tab=repositories">Browse all projects</a></p>
   </main>
 </body>
 </html>
