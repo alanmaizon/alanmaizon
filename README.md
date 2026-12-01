@@ -6,6 +6,7 @@ A collection of software, data, and interactive projects.
 
 - [CampusPulse](https://github.com/alanmaizon/CampusPulse) — An ASP.NET Core education-management API.
 - [FlowLens](https://github.com/alanmaizon/FlowLens) — A business-process analysis copilot that turns process documentation into reports and implementation opportunities.
+- [VenueFlow](https://github.com/alanmaizon/VenueFlow) — An AI wedding coordinator for couples and independent planners, built with Gemini.
 - [PyBot](https://github.com/alanmaizon/pybot) — A rule-based chatbot written in pure Python.
 
 ## Interactive projects
